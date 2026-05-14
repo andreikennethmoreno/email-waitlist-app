@@ -1,4 +1,4 @@
-# TracePaper Waitlist Landing Page
+# Waitlist Landing Page
 
 A single-page, high-converting email collection page for mobile app waitlists.
 
