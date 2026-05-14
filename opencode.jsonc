@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "@tuanhung303/opencode-acp@latest",
+    "@konuamah/context-bank",
+    "@tarquinen/opencode-dcp@latest",
+    "JuliusBrussee/caveman",
+    "JuliusBrussee/cavecrew",
+    "JuliusBrussee/caveman-stats",
+    "JuliusBrussee/caveman-review"
+  ]
+}
