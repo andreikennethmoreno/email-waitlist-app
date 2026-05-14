@@ -27,7 +27,7 @@ export default function DeviceMockup() {
   const phoneRef = useFadeIn()
 
   return (
-    <div className="relative flex items-center justify-center min-h-[600px] lg:min-h-screen px-6 sm:px-10 lg:px-16 py-12 lg:py-0">
+    <div className="relative flex items-center justify-center min-h-[600px] lg:min-h-screen px-6 sm:px-10 lg:px-16 py-12 lg:py-0 overflow-x-hidden">
       {/* Tablet wrapper */}
       <div
         ref={tabletRef}
@@ -115,11 +115,9 @@ export default function DeviceMockup() {
           </div>
         </div>
 
-        {/* Phone - inline below tablet on mobile, absolute at bottom-right on lg+ */}
-        {/* Phone - inline below tablet on mobile, absolute at bottom-right on lg+ */}
         <div
           ref={phoneRef}
-          className="fade-in-up hidden lg:block mt-4 lg:mt-0 lg:absolute lg:-bottom-3 lg:-right-20 xl:-right-32 w-[180px]"
+          className="fade-in-up hidden lg:block mt-4 lg:mt-0 lg:absolute lg:-bottom-3 lg:-right-14 xl:-right-16 w-[180px]"
           style={{ aspectRatio: "9 / 19.5" }}
         >
           <div className="bg-black rounded-[36px] p-[5px] shadow-2xl w-full h-full flex flex-col overflow-hidden">
@@ -213,14 +211,14 @@ export default function DeviceMockup() {
       </div>
 
       {/* Floating Notification: New insight */}
-      <div className="hidden sm:block absolute top-[15%] -left-2 lg:left-4 animate-float">
+      <div className="hidden sm:block absolute top-[15%] left-1 lg:left-4 animate-float">
         <div className="bg-white dark:bg-gray-800 shadow-lg rounded-lg px-3 py-2 text-[11px] font-medium text-gray-700 dark:text-gray-200 border border-gray-200 dark:border-gray-700 whitespace-nowrap">
           <span className="text-gold mr-1">&#9679;</span> New insight ready
         </div>
       </div>
 
       {/* Floating Notification: Streak */}
-      <div className="hidden sm:block absolute top-[40%] -right-1 lg:right-6 animate-float-delayed">
+      <div className="hidden sm:block absolute top-[40%] right-1 lg:right-4 animate-float-delayed">
         <div className="bg-gold shadow-lg rounded-lg px-3 py-2 text-[11px] font-bold text-black whitespace-nowrap">
           &#x1F525; 3-day streak!
         </div>
