@@ -27,19 +27,19 @@ export default function DeviceMockup() {
   const phoneRef = useFadeIn()
 
   return (
-    <div className="relative flex items-center justify-center min-h-[600px] lg:min-h-screen px-6 sm:px-10 lg:px-16 py-12 lg:py-0 overflow-x-hidden">
+    <div className="relative flex items-center justify-center min-h-[400px] lg:min-h-[550px] px-6 sm:px-10 lg:px-16 py-8 lg:py-0 overflow-x-hidden">
       {/* Tablet wrapper */}
       <div
         ref={tabletRef}
-        className="fade-in-right relative w-full max-w-sm lg:max-w-md"
+        className="fade-in-right relative w-full max-w-[300px] lg:max-w-sm lg:mr-auto"
       >
         {/* Tablet device */}
-        <div className="bg-black rounded-[32px] p-3 shadow-2xl">
-          <div className="flex justify-center mb-2">
+          <div className="bg-black rounded-[32px] p-3 shadow-2xl max-h-[560px] flex flex-col">
+          <div className="flex justify-center mb-2 shrink-0">
             <div className="w-24 h-1.5 bg-gray-700 rounded-full" />
           </div>
 
-          <div className="bg-gray-50 dark:bg-gray-900 rounded-2xl overflow-hidden">
+          <div className="bg-gray-50 dark:bg-gray-900 rounded-2xl overflow-y-auto min-h-0 flex-1">
             <div className="p-4 sm:p-5">
               <div className="flex justify-between items-center mb-4 text-[10px] text-gray-500 dark:text-gray-400">
                 <span className="font-semibold">9:41</span>
@@ -110,14 +110,14 @@ export default function DeviceMockup() {
             </div>
           </div>
 
-          <div className="flex justify-center mt-2">
+          <div className="flex justify-center mt-2 shrink-0">
             <div className="w-8 h-8 rounded-full border-2 border-gray-600" />
           </div>
         </div>
 
         <div
           ref={phoneRef}
-          className="fade-in-up hidden lg:block mt-4 lg:mt-0 lg:absolute lg:-bottom-3 lg:-right-14 xl:-right-16 w-[180px]"
+          className="fade-in-up hidden lg:block mt-4 lg:mt-0 lg:absolute lg:-bottom-2 lg:-right-10 xl:-right-12 w-[150px]"
           style={{ aspectRatio: "9 / 19.5" }}
         >
           <div className="bg-black rounded-[36px] p-[5px] shadow-2xl w-full h-full flex flex-col overflow-hidden">
@@ -211,14 +211,14 @@ export default function DeviceMockup() {
       </div>
 
       {/* Floating Notification: New insight */}
-      <div className="hidden sm:block absolute top-[15%] left-1 lg:left-4 animate-float">
+      <div className="hidden sm:block absolute top-[10%] left-1 lg:left-4 animate-float">
         <div className="bg-white dark:bg-gray-800 shadow-lg rounded-lg px-3 py-2 text-[11px] font-medium text-gray-700 dark:text-gray-200 border border-gray-200 dark:border-gray-700 whitespace-nowrap">
           <span className="text-gold mr-1">&#9679;</span> New insight ready
         </div>
       </div>
 
       {/* Floating Notification: Streak */}
-      <div className="hidden sm:block absolute top-[40%] right-1 lg:right-4 animate-float-delayed">
+      <div className="hidden sm:block absolute top-[35%] right-1 lg:right-4 animate-float-delayed">
         <div className="bg-gold shadow-lg rounded-lg px-3 py-2 text-[11px] font-bold text-black whitespace-nowrap">
           &#x1F525; 3-day streak!
         </div>

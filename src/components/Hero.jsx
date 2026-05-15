@@ -29,7 +29,7 @@ export default function Hero() {
   return (
     <div
       ref={ref}
-      className="fade-in-left flex flex-col justify-between min-h-screen px-6 sm:px-10 lg:px-16 py-12"
+      className="fade-in-left flex flex-col justify-between min-h-[70vh] lg:min-h-screen px-6 sm:px-10 lg:px-16 py-12"
     >
       <div>
         <span className="text-sm font-bold text-gold uppercase tracking-[0.2em]">
@@ -37,7 +37,7 @@ export default function Hero() {
         </span>
       </div>
 
-      <div className="flex-1 flex flex-col justify-center -mt-16">
+      <div className="flex-1 flex flex-col justify-center">
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
           {config.app.tagline.split('.').map((part, i, arr) => (
             <span key={i}>
