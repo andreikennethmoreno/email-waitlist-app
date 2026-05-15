@@ -1,6 +1,9 @@
+
 # Waitlist Landing Page
 
 A single-page, high-converting email collection page for mobile app waitlists.
+
+<img width="1383" height="809" alt="mockup" src="https://github.com/user-attachments/assets/4c36ba32-1401-4915-bf00-e7ee11761756" />
 
 ## Quick Start
 
